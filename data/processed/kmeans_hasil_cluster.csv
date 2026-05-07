@@ -1,0 +1,11 @@
+place_id,nama,kategori,recency,frequency,monetary,cluster_raw,segmen,pca1,pca2
+dummy_place_000,Warung Makan Blok M,store,5,1,4,2,Casual,-1.1354797291800498,1.2529379089449606
+dummy_place_001,Toko Baju Melawai,restaurant,1,4,5,1,Loyal,1.6825404895634617,0.30867072115556554
+dummy_place_002,Restoran Padang Jaya,food,5,1,1,2,Casual,-2.3430796951154966,-0.06010117866187898
+dummy_place_003,Kafe Sudirman,store,5,5,3,0,VIP,0.23640521083176855,1.0934565554558453
+dummy_place_004,Toko Kelontong Bu Sari,restaurant,5,2,2,2,Casual,-1.4969418076394394,0.4471281028020254
+dummy_place_005,Bakso Pak Kumis,food,1,3,4,1,Loyal,0.8364026020874034,-0.19855856030834
+dummy_place_006,Nasi Goreng 88,store,1,3,1,3,At-Risk,-0.37119736384804247,-1.51159764791518
+dummy_place_007,Apotek Sehat,restaurant,1,5,5,1,Loyal,2.1261450550610363,0.3782203067505223
+dummy_place_008,Minimarket Blok M,food,1,2,2,3,At-Risk,-0.412268607367136,-1.1434675376411911
+dummy_place_009,Es Teler 77,store,1,4,3,1,Loyal,0.8774738456064968,-0.5666886705823289

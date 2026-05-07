@@ -1,0 +1,401 @@
+user_id,tipe_user,rank,nama,kategori,rating_aktual,prediksi_rating,segmen
+U_9e3a3857,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_9e3a3857,foodie,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_9e3a3857,foodie,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_9e3a3857,foodie,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_9e3a3857,foodie,5,Es Teler 77,store,4.2,4.23,Loyal
+U_9e3a3857,foodie,6,Kafe Sudirman,store,4.1,4.04,VIP
+U_9e3a3857,foodie,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_9e3a3857,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_c7909fe2,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_c7909fe2,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_c7909fe2,budget,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_c7909fe2,budget,4,Es Teler 77,store,4.2,4.23,Loyal
+U_c7909fe2,budget,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_c7909fe2,budget,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_c7909fe2,budget,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_c7909fe2,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_d7837078,premium,1,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_d7837078,premium,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_d7837078,premium,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_d7837078,premium,4,Es Teler 77,store,4.2,4.23,Loyal
+U_d7837078,premium,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_d7837078,premium,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_d7837078,premium,7,Nasi Goreng 88,store,3.2,3.19,At-Risk
+U_d7837078,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_5b3a9336,healthy,1,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_5b3a9336,healthy,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_5b3a9336,healthy,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_5b3a9336,healthy,4,Es Teler 77,store,4.2,4.23,Loyal
+U_5b3a9336,healthy,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_5b3a9336,healthy,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_5b3a9336,healthy,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_5b3a9336,healthy,8,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_aa6a256f,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_aa6a256f,casual,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_aa6a256f,casual,3,Es Teler 77,store,4.2,4.23,Loyal
+U_aa6a256f,casual,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_aa6a256f,casual,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_aa6a256f,casual,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_aa6a256f,casual,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_aa6a256f,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_242462d4,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_242462d4,foodie,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_242462d4,foodie,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_242462d4,foodie,4,Es Teler 77,store,4.2,4.23,Loyal
+U_242462d4,foodie,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_242462d4,foodie,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_242462d4,foodie,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_242462d4,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_9bf7621d,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_9bf7621d,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_9bf7621d,budget,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_9bf7621d,budget,4,Es Teler 77,store,4.2,4.23,Loyal
+U_9bf7621d,budget,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_9bf7621d,budget,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_9bf7621d,budget,7,Nasi Goreng 88,store,3.2,3.21,At-Risk
+U_9bf7621d,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_56293a39,premium,1,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_56293a39,premium,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_56293a39,premium,3,Es Teler 77,store,4.2,4.23,Loyal
+U_56293a39,premium,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_56293a39,premium,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_56293a39,premium,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_56293a39,premium,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_56293a39,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_174969f4,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_174969f4,healthy,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_174969f4,healthy,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_174969f4,healthy,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_174969f4,healthy,5,Es Teler 77,store,4.2,4.23,Loyal
+U_174969f4,healthy,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_174969f4,healthy,7,Nasi Goreng 88,store,3.2,3.16,At-Risk
+U_174969f4,healthy,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_8a454c5d,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_8a454c5d,casual,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_8a454c5d,casual,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_8a454c5d,casual,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_8a454c5d,casual,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_8a454c5d,casual,6,Minimarket Blok M,food,3.2,3.29,At-Risk
+U_8a454c5d,casual,7,Nasi Goreng 88,store,3.2,3.16,At-Risk
+U_8a454c5d,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_d328d6fd,foodie,1,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_d328d6fd,foodie,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_d328d6fd,foodie,3,Es Teler 77,store,4.2,4.23,Loyal
+U_d328d6fd,foodie,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_d328d6fd,foodie,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_d328d6fd,foodie,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_d328d6fd,foodie,7,Nasi Goreng 88,store,3.2,3.19,At-Risk
+U_d328d6fd,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_9e7f8816,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_9e7f8816,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_9e7f8816,budget,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_9e7f8816,budget,4,Es Teler 77,store,4.2,4.24,Loyal
+U_9e7f8816,budget,5,Toko Kelontong Bu Sari,restaurant,3.9,3.92,Casual
+U_9e7f8816,budget,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_9e7f8816,budget,7,Nasi Goreng 88,store,3.2,3.24,At-Risk
+U_9e7f8816,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_62830c8d,premium,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_62830c8d,premium,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_62830c8d,premium,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_62830c8d,premium,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_62830c8d,premium,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_62830c8d,premium,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_62830c8d,premium,7,Nasi Goreng 88,store,3.2,3.19,At-Risk
+U_62830c8d,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_bb4177af,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_bb4177af,healthy,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_bb4177af,healthy,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_bb4177af,healthy,4,Es Teler 77,store,4.2,4.23,Loyal
+U_bb4177af,healthy,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_bb4177af,healthy,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_bb4177af,healthy,7,Nasi Goreng 88,store,3.2,3.2,At-Risk
+U_bb4177af,healthy,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_bedc5512,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_bedc5512,casual,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_bedc5512,casual,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_bedc5512,casual,4,Es Teler 77,store,4.2,4.23,Loyal
+U_bedc5512,casual,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_bedc5512,casual,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_bedc5512,casual,7,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_bedc5512,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_a9157e2b,foodie,1,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_a9157e2b,foodie,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_a9157e2b,foodie,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_a9157e2b,foodie,4,Es Teler 77,store,4.2,4.23,Loyal
+U_a9157e2b,foodie,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_a9157e2b,foodie,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_a9157e2b,foodie,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_a9157e2b,foodie,8,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_4d6f8dcf,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_4d6f8dcf,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_4d6f8dcf,budget,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_4d6f8dcf,budget,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_4d6f8dcf,budget,5,Es Teler 77,store,4.2,4.23,Loyal
+U_4d6f8dcf,budget,6,Kafe Sudirman,store,4.1,4.04,VIP
+U_4d6f8dcf,budget,7,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_4d6f8dcf,budget,8,Nasi Goreng 88,store,3.2,3.19,At-Risk
+U_b8cfa4d2,premium,1,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_b8cfa4d2,premium,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_b8cfa4d2,premium,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_b8cfa4d2,premium,4,Es Teler 77,store,4.2,4.23,Loyal
+U_b8cfa4d2,premium,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_b8cfa4d2,premium,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_b8cfa4d2,premium,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_b8cfa4d2,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_4a20d205,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_4a20d205,healthy,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_4a20d205,healthy,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_4a20d205,healthy,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_4a20d205,healthy,5,Es Teler 77,store,4.2,4.23,Loyal
+U_4a20d205,healthy,6,Kafe Sudirman,store,4.1,4.04,VIP
+U_4a20d205,healthy,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_4a20d205,healthy,8,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_8a45ae4b,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_8a45ae4b,casual,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_8a45ae4b,casual,3,Es Teler 77,store,4.2,4.23,Loyal
+U_8a45ae4b,casual,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_8a45ae4b,casual,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_8a45ae4b,casual,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_8a45ae4b,casual,7,Nasi Goreng 88,store,3.2,3.2,At-Risk
+U_8a45ae4b,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_db30fc48,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_db30fc48,foodie,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_db30fc48,foodie,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_db30fc48,foodie,4,Es Teler 77,store,4.2,4.23,Loyal
+U_db30fc48,foodie,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_db30fc48,foodie,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_db30fc48,foodie,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_db30fc48,foodie,8,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_d5c4d7d6,budget,1,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_d5c4d7d6,budget,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_d5c4d7d6,budget,3,Es Teler 77,store,4.2,4.23,Loyal
+U_d5c4d7d6,budget,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_d5c4d7d6,budget,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_d5c4d7d6,budget,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_d5c4d7d6,budget,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_d5c4d7d6,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_b7b47d64,premium,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_b7b47d64,premium,2,Apotek Sehat,restaurant,4.6,4.49,Loyal
+U_b7b47d64,premium,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_b7b47d64,premium,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_b7b47d64,premium,5,Es Teler 77,store,4.2,4.25,Loyal
+U_b7b47d64,premium,6,Toko Kelontong Bu Sari,restaurant,3.9,3.92,Casual
+U_b7b47d64,premium,7,Minimarket Blok M,food,3.2,3.27,At-Risk
+U_b7b47d64,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_3c800cba,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_3c800cba,healthy,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_3c800cba,healthy,3,Es Teler 77,store,4.2,4.23,Loyal
+U_3c800cba,healthy,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_3c800cba,healthy,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_3c800cba,healthy,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_3c800cba,healthy,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_3c800cba,healthy,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_44883a2d,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_44883a2d,casual,2,Apotek Sehat,restaurant,4.6,4.49,Loyal
+U_44883a2d,casual,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_44883a2d,casual,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_44883a2d,casual,5,Es Teler 77,store,4.2,4.25,Loyal
+U_44883a2d,casual,6,Toko Kelontong Bu Sari,restaurant,3.9,3.92,Casual
+U_44883a2d,casual,7,Minimarket Blok M,food,3.2,3.27,At-Risk
+U_44883a2d,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_19f7d0dc,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_19f7d0dc,foodie,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_19f7d0dc,foodie,3,Es Teler 77,store,4.2,4.23,Loyal
+U_19f7d0dc,foodie,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_19f7d0dc,foodie,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_19f7d0dc,foodie,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_19f7d0dc,foodie,7,Nasi Goreng 88,store,3.2,3.19,At-Risk
+U_19f7d0dc,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_7ce11960,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_7ce11960,budget,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_7ce11960,budget,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_7ce11960,budget,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_7ce11960,budget,5,Es Teler 77,store,4.2,4.23,Loyal
+U_7ce11960,budget,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_7ce11960,budget,7,Nasi Goreng 88,store,3.2,3.14,At-Risk
+U_7ce11960,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_adbe90ba,premium,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_adbe90ba,premium,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_adbe90ba,premium,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_adbe90ba,premium,4,Es Teler 77,store,4.2,4.24,Loyal
+U_adbe90ba,premium,5,Kafe Sudirman,store,4.1,4.06,VIP
+U_adbe90ba,premium,6,Toko Kelontong Bu Sari,restaurant,3.9,3.92,Casual
+U_adbe90ba,premium,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_adbe90ba,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_d35f5b3c,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_d35f5b3c,healthy,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_d35f5b3c,healthy,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_d35f5b3c,healthy,4,Es Teler 77,store,4.2,4.23,Loyal
+U_d35f5b3c,healthy,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_d35f5b3c,healthy,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_d35f5b3c,healthy,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_d35f5b3c,healthy,8,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_80d355f9,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_80d355f9,casual,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_80d355f9,casual,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_80d355f9,casual,4,Es Teler 77,store,4.2,4.24,Loyal
+U_80d355f9,casual,5,Kafe Sudirman,store,4.1,4.06,VIP
+U_80d355f9,casual,6,Toko Kelontong Bu Sari,restaurant,3.9,3.92,Casual
+U_80d355f9,casual,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_80d355f9,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_6a0d1bed,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_6a0d1bed,foodie,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_6a0d1bed,foodie,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_6a0d1bed,foodie,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_6a0d1bed,foodie,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_6a0d1bed,foodie,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_6a0d1bed,foodie,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_6a0d1bed,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_b1853a2a,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_b1853a2a,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_b1853a2a,budget,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_b1853a2a,budget,4,Es Teler 77,store,4.2,4.23,Loyal
+U_b1853a2a,budget,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_b1853a2a,budget,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_b1853a2a,budget,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_b1853a2a,budget,8,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_1db47f11,premium,1,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_1db47f11,premium,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_1db47f11,premium,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_1db47f11,premium,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_1db47f11,premium,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_1db47f11,premium,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_1db47f11,premium,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_1db47f11,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_346c1d6d,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_346c1d6d,healthy,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_346c1d6d,healthy,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_346c1d6d,healthy,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_346c1d6d,healthy,5,Es Teler 77,store,4.2,4.23,Loyal
+U_346c1d6d,healthy,6,Kafe Sudirman,store,4.1,4.04,VIP
+U_346c1d6d,healthy,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_346c1d6d,healthy,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_35adca7e,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_35adca7e,casual,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_35adca7e,casual,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_35adca7e,casual,4,Es Teler 77,store,4.2,4.24,Loyal
+U_35adca7e,casual,5,Kafe Sudirman,store,4.1,4.05,VIP
+U_35adca7e,casual,6,Toko Kelontong Bu Sari,restaurant,3.9,3.92,Casual
+U_35adca7e,casual,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_35adca7e,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_4fa42f1c,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_4fa42f1c,foodie,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_4fa42f1c,foodie,3,Es Teler 77,store,4.2,4.23,Loyal
+U_4fa42f1c,foodie,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_4fa42f1c,foodie,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_4fa42f1c,foodie,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_4fa42f1c,foodie,7,Nasi Goreng 88,store,3.2,3.2,At-Risk
+U_4fa42f1c,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_34b6a35c,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_34b6a35c,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_34b6a35c,budget,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_34b6a35c,budget,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_34b6a35c,budget,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_34b6a35c,budget,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_34b6a35c,budget,7,Nasi Goreng 88,store,3.2,3.2,At-Risk
+U_34b6a35c,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_eec085a7,premium,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_eec085a7,premium,2,Bakso Pak Kumis,food,4.4,4.34,Loyal
+U_eec085a7,premium,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_eec085a7,premium,4,Es Teler 77,store,4.2,4.23,Loyal
+U_eec085a7,premium,5,Kafe Sudirman,store,4.1,4.03,VIP
+U_eec085a7,premium,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_eec085a7,premium,7,Minimarket Blok M,food,3.2,3.29,At-Risk
+U_eec085a7,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_13ad02d8,healthy,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_13ad02d8,healthy,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_13ad02d8,healthy,3,Es Teler 77,store,4.2,4.23,Loyal
+U_13ad02d8,healthy,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_13ad02d8,healthy,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_13ad02d8,healthy,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_13ad02d8,healthy,7,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_13ad02d8,healthy,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_d541860e,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_d541860e,casual,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_d541860e,casual,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_d541860e,casual,4,Es Teler 77,store,4.2,4.23,Loyal
+U_d541860e,casual,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_d541860e,casual,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_d541860e,casual,7,Nasi Goreng 88,store,3.2,3.2,At-Risk
+U_d541860e,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_e7a38203,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_e7a38203,foodie,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_e7a38203,foodie,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_e7a38203,foodie,4,Es Teler 77,store,4.2,4.23,Loyal
+U_e7a38203,foodie,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_e7a38203,foodie,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_e7a38203,foodie,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_e7a38203,foodie,8,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_ef7bb20a,budget,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_ef7bb20a,budget,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_ef7bb20a,budget,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_ef7bb20a,budget,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_ef7bb20a,budget,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_ef7bb20a,budget,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_ef7bb20a,budget,7,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_ef7bb20a,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_c0dcd320,premium,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_c0dcd320,premium,2,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_c0dcd320,premium,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_c0dcd320,premium,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_c0dcd320,premium,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_c0dcd320,premium,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_c0dcd320,premium,7,Nasi Goreng 88,store,3.2,3.21,At-Risk
+U_c0dcd320,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_c5fbe0d6,healthy,1,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_c5fbe0d6,healthy,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_c5fbe0d6,healthy,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_c5fbe0d6,healthy,4,Es Teler 77,store,4.2,4.23,Loyal
+U_c5fbe0d6,healthy,5,Kafe Sudirman,store,4.1,4.04,VIP
+U_c5fbe0d6,healthy,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_c5fbe0d6,healthy,7,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_c5fbe0d6,healthy,8,Nasi Goreng 88,store,3.2,3.18,At-Risk
+U_a0359bea,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_a0359bea,casual,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_a0359bea,casual,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_a0359bea,casual,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_a0359bea,casual,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_a0359bea,casual,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_a0359bea,casual,7,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_a0359bea,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_82e4acb2,foodie,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_82e4acb2,foodie,2,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_82e4acb2,foodie,3,Warung Makan Blok M,store,4.3,4.32,Casual
+U_82e4acb2,foodie,4,Es Teler 77,store,4.2,4.23,Loyal
+U_82e4acb2,foodie,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_82e4acb2,foodie,6,Minimarket Blok M,food,3.2,3.29,At-Risk
+U_82e4acb2,foodie,7,Nasi Goreng 88,store,3.2,3.15,At-Risk
+U_82e4acb2,foodie,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_76446129,budget,1,Apotek Sehat,restaurant,4.6,4.48,Loyal
+U_76446129,budget,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_76446129,budget,3,Es Teler 77,store,4.2,4.23,Loyal
+U_76446129,budget,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_76446129,budget,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_76446129,budget,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_76446129,budget,7,Nasi Goreng 88,store,3.2,3.2,At-Risk
+U_76446129,budget,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_ad0a820b,premium,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_ad0a820b,premium,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_ad0a820b,premium,3,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_ad0a820b,premium,4,Es Teler 77,store,4.2,4.23,Loyal
+U_ad0a820b,premium,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_ad0a820b,premium,6,Minimarket Blok M,food,3.2,3.29,At-Risk
+U_ad0a820b,premium,7,Nasi Goreng 88,store,3.2,3.15,At-Risk
+U_ad0a820b,premium,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_8bb40c09,healthy,1,Bakso Pak Kumis,food,4.4,4.35,Loyal
+U_8bb40c09,healthy,2,Warung Makan Blok M,store,4.3,4.32,Casual
+U_8bb40c09,healthy,3,Es Teler 77,store,4.2,4.23,Loyal
+U_8bb40c09,healthy,4,Kafe Sudirman,store,4.1,4.04,VIP
+U_8bb40c09,healthy,5,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_8bb40c09,healthy,6,Minimarket Blok M,food,3.2,3.28,At-Risk
+U_8bb40c09,healthy,7,Nasi Goreng 88,store,3.2,3.17,At-Risk
+U_8bb40c09,healthy,8,Restoran Padang Jaya,food,3.1,3.0,Casual
+U_306dec18,casual,1,Toko Baju Melawai,restaurant,4.5,4.55,Loyal
+U_306dec18,casual,2,Apotek Sehat,restaurant,4.6,4.47,Loyal
+U_306dec18,casual,3,Bakso Pak Kumis,food,4.4,4.34,Loyal
+U_306dec18,casual,4,Warung Makan Blok M,store,4.3,4.32,Casual
+U_306dec18,casual,5,Es Teler 77,store,4.2,4.23,Loyal
+U_306dec18,casual,6,Toko Kelontong Bu Sari,restaurant,3.9,3.93,Casual
+U_306dec18,casual,7,Minimarket Blok M,food,3.2,3.29,At-Risk
+U_306dec18,casual,8,Restoran Padang Jaya,food,3.1,3.0,Casual

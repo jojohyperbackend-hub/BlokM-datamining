@@ -1,0 +1,5 @@
+segmen,recency,frequency,monetary,jumlah_toko,rfm_total
+VIP,5.0,5.0,3.0,1,13.0
+Loyal,1.0,4.0,4.25,4,9.25
+Casual,5.0,1.333,2.333,3,8.666
+At-Risk,1.0,2.5,1.5,2,5.0
